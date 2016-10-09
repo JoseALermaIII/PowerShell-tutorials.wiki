@@ -22,9 +22,9 @@ Seriously, don't do it. You'll be killing kittens (or _insert_preferred_animal_h
 # Getting Started  
 You're going to need a Windows Operating System (Windows Vista minimum, Windows 10 recommended)  
 ## Command-Line Interface
-Generally, you can access PowerShell by clicking the Start button, clicking All Programs, clicking Accessories, clicking Windows PowerShell, and then clicking Windows PowerShell. Alternatively, click the Start button and in the Search box, type PowerShell, and then, in the list of results, double-click Windows PowerShell.
+Generally, you can access PowerShell by clicking the following `Start button > All Programs > Accessories > Windows PowerShell > Windows PowerShell`. Alternatively, click the Start button and in the Search box, type `PowerShell`, and then, in the list of results, double-click `Windows PowerShell`.
 
-For some versions, you can also press Win+R, type "powershell" (without quotes), and hit Enter.
+For some versions, you can also press `Win+R`, type `powershell`, and hit Enter.
 ## Integrated Scripting Environment
 You can also use the Windows PowerShell ISE (or Integrated Scripting Environment). It is very similar to an IDE in that you have an editor to write your script and an adjacent pane to execute it in a CLI. It also supports add-ons. PowerShell ISE can be found similarly to PowerShell.
 
