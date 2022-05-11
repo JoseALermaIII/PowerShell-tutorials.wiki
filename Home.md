@@ -27,6 +27,8 @@ Generally, you can access PowerShell by clicking the following `Start button > A
 For some versions, you can also press `Win+R`, type `powershell`, and hit Enter.
 ## Integrated Scripting Environment
 You can also use the Windows PowerShell ISE (or Integrated Scripting Environment). It is very similar to an IDE in that you have an editor to write your script and an adjacent pane to execute it in a CLI. It also supports add-ons. PowerShell ISE can be found similarly to PowerShell.
+## VSCodium
+Since [VSCodium](https://vscodium.com/) is built for Windows, it's easy to add the [PowerShell Extension](https://open-vsx.org/extension/ms-vscode/powershell) with nifty features like local debugging and IntelliSense.
 
 That is it! Getting started is that easy.
 
